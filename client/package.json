@@ -15,7 +15,7 @@
     "@tailwindcss/vite": "^4.1.12",
     "astro": "^5.12.3",
     "svelte": "^5.38.2",
-    "typescript": "^5.9.2"
+    "typescript": "^5.9.3"
   },
   "devDependencies": {
     "@playwright/test": "^1.55.0",
